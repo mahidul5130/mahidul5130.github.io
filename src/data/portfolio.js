@@ -14,7 +14,7 @@ export const availability = [
 ];
 
 export const heroSignals = [
-  { value: "3.5+", label: "years shipping Laravel systems" },
+  { value: "5", label: "years of professional experience" },
   { value: "50k+", label: "users supported in payment flows" },
   { value: "5", label: "production domains covered" },
 ];
