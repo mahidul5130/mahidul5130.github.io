@@ -28,9 +28,18 @@ export const stats = [
 
 export const experience = [
   {
+    title: "Software Engineer",
+    company: "ACI PLC",
+    period: "August 2026 - Present",
+    logos: [],
+    points: [
+      "Developing and maintaining enterprise applications using Laravel, Vue.js, and REST APIs.",
+    ],
+  },
+  {
     title: "Software Engineer (Laravel)",
     company: "Systems Solutions & Development Technologies (SSD-TECH) / Dotlines",
-    period: "June 2023 - Present",
+    period: "June 2023 - August 2026",
     logos: [
       { src: "/logo/company/ssd-tech.png", alt: "SSD-TECH logo" },
       { src: "/logo/company/dotlines.svg", alt: "Dotlines logo" },
