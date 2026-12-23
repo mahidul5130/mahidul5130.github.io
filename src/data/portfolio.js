@@ -31,7 +31,9 @@ export const experience = [
     title: "Software Engineer",
     company: "ACI PLC",
     period: "August 2026 - Present",
-    logos: [],
+    logos: [
+      { src: "/logo/company/ACI_logo.svg.png", alt: "ACI PLC logo" },
+    ],
     points: [
       "Developing and maintaining enterprise applications using Laravel, Vue.js, and REST APIs.",
     ],
