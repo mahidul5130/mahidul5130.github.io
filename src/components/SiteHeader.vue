@@ -34,10 +34,6 @@
         >
           {{ link.label }}
         </a>
-        <a class="nav-cta" href="/Md_Mahidul_Haque_Laravel_Vue_CV.pdf">
-          <Download :size="16" />
-          CV
-        </a>
       </div>
     </nav>
   </header>
@@ -45,7 +41,7 @@
 
 <script setup>
 import { ref, watch } from "vue";
-import { Download, Menu, Sparkles, X } from "lucide-vue-next";
+import { Menu, Sparkles, X } from "lucide-vue-next";
 
 const props = defineProps({
   activeSection: {

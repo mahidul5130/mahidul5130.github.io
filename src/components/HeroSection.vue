@@ -16,10 +16,6 @@
         </p>
 
         <div class="hero-actions" aria-label="Primary links">
-          <a class="button primary" href="/Md_Mahidul_Haque_Laravel_Vue_CV.pdf">
-            <Download :size="18" />
-            Download CV
-          </a>
           <a class="button ghost" href="mailto:mahidul5130@gmail.com">
             <Mail :size="18" />
             Email
@@ -86,7 +82,6 @@ import { computed, ref } from "vue";
 import {
   BriefcaseBusiness,
   CreditCard,
-  Download,
   Facebook,
   Github,
   Globe2,
